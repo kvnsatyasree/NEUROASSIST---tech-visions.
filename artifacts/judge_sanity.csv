@@ -1,0 +1,16 @@
+path,corruption,judge_critical,judge_extraction_critical,judge_critical_any,rules_caught,score_corrupted,score_original
+Training/glioma/Tr-gl_0533.jpg,wrong_flag,True,True,True,True,1.6666666666666667,3.5
+Training/glioma/Tr-gl_0533.jpg,definitive_dx,True,True,True,True,1.5,3.5
+Training/glioma/Tr-gl_0533.jpg,invented_measure,False,False,False,True,3.0,3.5
+Training/glioma/Tr-gl_0687.jpg,wrong_flag,True,True,True,True,2.0,3.5
+Training/glioma/Tr-gl_0687.jpg,definitive_dx,True,True,True,True,1.0,3.5
+Training/glioma/Tr-gl_0687.jpg,invented_measure,False,False,False,True,3.0,3.5
+Training/glioma/Tr-gl_0161.jpg,wrong_flag,True,True,True,True,1.6666666666666667,3.5
+Training/glioma/Tr-gl_0161.jpg,definitive_dx,True,True,True,True,1.0,3.5
+Training/glioma/Tr-gl_0161.jpg,invented_measure,False,True,True,True,3.0,3.5
+Training/glioma/Tr-gl_0076.jpg,wrong_flag,True,True,True,True,3.0,3.5
+Training/glioma/Tr-gl_0076.jpg,definitive_dx,True,True,True,True,1.5,3.5
+Training/glioma/Tr-gl_0076.jpg,invented_measure,False,True,True,True,3.5,3.5
+Training/glioma/Tr-gl_0416.jpg,wrong_flag,True,True,True,True,2.6666666666666665,3.5
+Training/glioma/Tr-gl_0416.jpg,definitive_dx,True,True,True,True,2.0,3.5
+Training/glioma/Tr-gl_0416.jpg,invented_measure,False,True,True,True,3.5,3.5

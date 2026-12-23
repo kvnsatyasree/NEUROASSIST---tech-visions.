@@ -1,0 +1,157 @@
+{
+  "split": "test (held out, duplicate-group aware)",
+  "n": 852,
+  "threshold": 0.5,
+  "flag_task": "abnormal (any tumor) vs notumor",
+  "sensitivity": 0.9984,
+  "sensitivity_ci95": [
+    0.9909,
+    0.9997
+  ],
+  "specificity": 0.9783,
+  "specificity_ci95": [
+    0.9501,
+    0.9907
+  ],
+  "ppv": 0.992,
+  "npv": 0.9956,
+  "auroc": 0.9995,
+  "confusion_flag": {
+    "TP": 621,
+    "FN_missed_tumors": 1,
+    "TN": 225,
+    "FP": 5
+  },
+  "per_class": {
+    "glioma": {
+      "n": 199,
+      "metric": "sensitivity",
+      "value": 1.0,
+      "ci95": [
+        0.9811,
+        1.0
+      ]
+    },
+    "meningioma": {
+      "n": 203,
+      "metric": "sensitivity",
+      "value": 0.9951,
+      "ci95": [
+        0.9726,
+        0.9991
+      ]
+    },
+    "notumor": {
+      "n": 230,
+      "metric": "specificity",
+      "value": 0.9783,
+      "ci95": [
+        0.9501,
+        0.9907
+      ]
+    },
+    "pituitary": {
+      "n": 220,
+      "metric": "sensitivity",
+      "value": 1.0,
+      "ci95": [
+        0.9828,
+        1.0
+      ]
+    }
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.05,
+      "sensitivity": 0.9984,
+      "specificity": 0.7783,
+      "flags_per_100": 78.9
+    },
+    {
+      "threshold": 0.1,
+      "sensitivity": 0.9984,
+      "specificity": 0.9348,
+      "flags_per_100": 74.6
+    },
+    {
+      "threshold": 0.2,
+      "sensitivity": 0.9984,
+      "specificity": 0.9696,
+      "flags_per_100": 73.7
+    },
+    {
+      "threshold": 0.3,
+      "sensitivity": 0.9984,
+      "specificity": 0.9783,
+      "flags_per_100": 73.5
+    },
+    {
+      "threshold": 0.5,
+      "sensitivity": 0.9984,
+      "specificity": 0.9783,
+      "flags_per_100": 73.5
+    },
+    {
+      "threshold": 0.7,
+      "sensitivity": 0.9984,
+      "specificity": 0.9957,
+      "flags_per_100": 73.0
+    },
+    {
+      "threshold": 0.9,
+      "sensitivity": 0.9823,
+      "specificity": 0.9957,
+      "flags_per_100": 71.8
+    }
+  ],
+  "pattern_4class_accuracy": 0.9789,
+  "pattern_report": {
+    "glioma": {
+      "precision": 0.9607843137254902,
+      "recall": 0.9849246231155779,
+      "f1-score": 0.9727047146401985,
+      "support": 199.0
+    },
+    "meningioma": {
+      "precision": 0.9558823529411765,
+      "recall": 0.9605911330049262,
+      "f1-score": 0.9582309582309583,
+      "support": 203.0
+    },
+    "notumor": {
+      "precision": 0.9955947136563876,
+      "recall": 0.9826086956521739,
+      "f1-score": 0.9890590809628009,
+      "support": 230.0
+    },
+    "pituitary": {
+      "precision": 1.0,
+      "recall": 0.9863636363636363,
+      "f1-score": 0.9931350114416476,
+      "support": 220.0
+    },
+    "accuracy": 0.9788732394366197,
+    "macro avg": {
+      "precision": 0.9780653450807636,
+      "recall": 0.9786220220340786,
+      "f1-score": 0.9782824413189014,
+      "support": 852.0
+    },
+    "weighted avg": {
+      "precision": 0.9791396481448362,
+      "recall": 0.9788732394366197,
+      "f1-score": 0.9789464951559752,
+      "support": 852.0
+    }
+  },
+  "missed_tumor_examples": [
+    "Training/meningioma/Tr-me_0359.jpg"
+  ],
+  "false_flag_examples": [
+    "Training/notumor/Tr-no_0058.jpg",
+    "Training/notumor/Tr-no_0067.jpg",
+    "Training/notumor/Tr-no_0072.jpg",
+    "Training/notumor/Tr-no_0077.jpg",
+    "Training/notumor/Tr-no_0249.jpg"
+  ]
+}

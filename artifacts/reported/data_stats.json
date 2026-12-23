@@ -1,0 +1,29 @@
+{
+  "images": 5712,
+  "dup_groups": 343,
+  "images_in_dup_groups": 1016,
+  "groups_with_conflicting_labels": 0,
+  "images_dropped_conflicting_labels": 0,
+  "split_counts": {
+    "glioma": {
+      "test": 199,
+      "train": 924,
+      "val": 198
+    },
+    "meningioma": {
+      "test": 203,
+      "train": 935,
+      "val": 201
+    },
+    "notumor": {
+      "test": 230,
+      "train": 1096,
+      "val": 269
+    },
+    "pituitary": {
+      "test": 220,
+      "train": 1016,
+      "val": 221
+    }
+  }
+}

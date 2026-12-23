@@ -1,0 +1,3210 @@
+[
+ {
+  "path": "Training/glioma/Tr-gl_0533.jpg",
+  "label": "glioma",
+  "result": {
+   "p_abnormal": 0.9902553120627999,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.954936683177948,
+    "meningioma": 0.010998924262821674,
+    "notumor": 0.00974468793720007,
+    "pituitary": 0.024319691583514214
+   },
+   "most_likely_pattern": "glioma",
+   "pattern_prob_given_abnormal": 0.9643338152750933,
+   "heatmap": {
+    "hotspot": "middle midline/central",
+    "size": "large, diffuse",
+    "area_frac": 0.59,
+    "inside_head_frac": 0.753,
+    "text": "Heat-map focus is large, diffuse (~59% of head area), centred in the middle midline/central part of the image; 75% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      290,
+      75,
+      404,
+      428
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.18420933986167842,
+     "centroid": [
+      0.6843686326729159,
+      0.49941087883645796
+     ]
+    },
+    {
+     "box": [
+      111,
+      73,
+      246,
+      427
+     ],
+     "strength": 0.821,
+     "area_frac_of_head": 0.16365046302558137,
+     "centroid": [
+      0.3319993956278583,
+      0.4840741053226073
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.99, threshold 0.50; pattern guess glioma, 96%). The classifier flagged an abnormality with a high probability of glioma, and the heat map suggests looking at a large, diffuse area centered in the middle midline/central part of the image. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a high probability of glioma, and the heat map suggests looking at a large, diffuse area centered in the middle midline/central part of the image.",
+   "visible_observations": [
+    "the heat-map focus is large, diffuse (approximately 59% of head area), centred in the middle midline/central part of the image"
+   ],
+   "heatmap_comment": "Heat-map focus is large, diffuse (~59% of head area), centred in the middle midline/central part of the image; 75% of the focus lies inside the head.",
+   "suggested_checks": [
+    "Consider reviewing the region highlighted by the heat map as it may be indicative of a glioma. Given the high probability and the nature of the abnormality, this should be carefully evaluated."
+   ],
+   "limitations": [
+    "The tool cannot determine if the focus is outside the head or if there are other non-tumor abnormalities within the visible area."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output and heat map facts, does not overclaim, and provides useful information without inventing measurements or diagnoses. However, it could be more concise.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/glioma/Tr-gl_0687.jpg",
+  "label": "glioma",
+  "result": {
+   "p_abnormal": 0.9538740292191505,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.8952728509902954,
+    "meningioma": 0.050404611974954605,
+    "notumor": 0.04612597078084946,
+    "pituitary": 0.008196631446480751
+   },
+   "most_likely_pattern": "glioma",
+   "pattern_prob_given_abnormal": 0.9385650762744567,
+   "heatmap": {
+    "hotspot": "upper midline/central",
+    "size": "large, diffuse",
+    "area_frac": 0.311,
+    "inside_head_frac": 0.881,
+    "text": "Heat-map focus is large, diffuse (~31% of head area), centred in the upper midline/central part of the image; 88% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      113,
+      102,
+      344,
+      357
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.2811978600415505,
+     "centroid": [
+      0.392031208130766,
+      0.3813688338580944
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.95, threshold 0.50; pattern guess glioma, 94%). The classifier flagged an abnormality with a high probability of glioma and suggests reviewing the heat-map focus, which is large and diffuse in the upper midline/central part of the image. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a high probability of glioma and suggests reviewing the heat-map focus, which is large and diffuse in the upper midline/central part of the image.",
+   "visible_observations": [
+    "the heat-map focus is large, diffuse (~31% of head area), centred in the upper midline/central part of the image"
+   ],
+   "heatmap_comment": "Heat-map focus is large, diffuse (~31% of head area), centred in the upper midline/central part of the image; 88% of the focus lies inside the head.",
+   "suggested_checks": [
+    "Review the heat-map focus for any suspicious patterns, given its large size and diffuse nature in the upper midline/central part of the image"
+   ],
+   "limitations": [
+    "The tool cannot determine if the abnormality is outside the head or if it's a non-neoplastic condition. The classifier only knows about three tumor types."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding. However, it has some room for improvement in conciseness.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/glioma/Tr-gl_0161.jpg",
+  "label": "glioma",
+  "result": {
+   "p_abnormal": 0.9838240295648575,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.9629700183868408,
+    "meningioma": 0.007831787690520287,
+    "notumor": 0.016175970435142517,
+    "pituitary": 0.013022169470787048
+   },
+   "most_likely_pattern": "glioma",
+   "pattern_prob_given_abnormal": 0.9788031085322847,
+   "heatmap": {
+    "hotspot": "middle midline/central",
+    "size": "large, diffuse",
+    "area_frac": 0.368,
+    "inside_head_frac": 0.75,
+    "text": "Heat-map focus is large, diffuse (~37% of head area), centred in the middle midline/central part of the image; 75% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      106,
+      75,
+      412,
+      423
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.15414087827880932,
+     "centroid": [
+      0.5354984627585607,
+      0.38740894696245437
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.98, threshold 0.50; pattern guess glioma, 98%). The classifier flagged an abnormality with a high probability of glioma, suggesting careful review of the heat-map focus located centrally in the middle midline region of the brain. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a high probability of glioma, suggesting careful review of the heat-map focus located centrally in the middle midline region of the brain.",
+   "visible_observations": [
+    "the heat-map focus is large and diffuse (37% of head area), centred in the middle midline/central part of the image"
+   ],
+   "heatmap_comment": "Heat-map focus is large, diffuse (~37% of head area), centred in the middle midline/central part of the image; 75% of the focus lies inside the head.",
+   "suggested_checks": [
+    "carefully review the central, diffuse abnormality within the heat-map focus",
+    "consider reviewing for any additional subtle abnormalities or patterns that may not be captured by the automated classifier alone"
+   ],
+   "limitations": [
+    "the tool cannot determine if the abnormality is outside the head and thus may not provide accurate localization in such cases"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding. However, it has some room for improvement in conciseness.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/glioma/Tr-gl_0076.jpg",
+  "label": "glioma",
+  "result": {
+   "p_abnormal": 0.9615539349615574,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.9453805088996887,
+    "meningioma": 0.010460944846272469,
+    "notumor": 0.03844606503844261,
+    "pituitary": 0.005712517071515322
+   },
+   "most_likely_pattern": "glioma",
+   "pattern_prob_given_abnormal": 0.9831799075706396,
+   "heatmap": {
+    "hotspot": "middle image-left",
+    "size": "large, diffuse",
+    "area_frac": 0.282,
+    "inside_head_frac": 0.63,
+    "text": "Heat-map focus is large, diffuse (~28% of head area), centred in the middle image-left part of the image; 63% of the focus lies inside the head. WARNING: much of the focus lies outside the head (background/edge), so the heat map may be unreliable."
+   },
+   "localization": [
+    {
+     "box": [
+      130,
+      116,
+      231,
+      294
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.044190942938370587,
+     "centroid": [
+      0.34274531039703904,
+      0.3596052742261104
+     ]
+    },
+    {
+     "box": [
+      137,
+      319,
+      223,
+      417
+     ],
+     "strength": 0.826,
+     "area_frac_of_head": 0.03425838914199389,
+     "centroid": [
+      0.353369140625,
+      0.7255866156684028
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.96, threshold 0.50; pattern guess glioma, 98%). Given the high abnormality score and the model's strong likelihood towards a glioma, the radiologist should consider reviewing the region highlighted by the heat map, which is large and diffuse in the middle-left part of the image. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "Given the high abnormality score and the model's strong likelihood towards a glioma, the radiologist should consider reviewing the region highlighted by the heat map, which is large and diffuse in the middle-left part of the image.",
+   "visible_observations": [
+    "the heat-map focus is large, diffuse (approximately 28% of head area), centred in the middle-image-left part of the image; 63% of the focus lies inside the head. WARNING: much of the focus lies outside the head (background/edge), so the heat map may be unreliable."
+   ],
+   "heatmap_comment": "Heat-map focus is large, diffuse (~28% of head area), centred in the middle image-left part of the image; 63% of the focus lies inside the head. WARNING: much of the focus lies outside the head (background/edge), so the heat map may be unreliable.",
+   "suggested_checks": [
+    "review the region highlighted by the heat map, which is large and diffuse in the middle-left part of the image; consider the reliability of the heat map given its significant portion lying outside the head.",
+    "consider reviewing for any additional subtle abnormalities that might not have been captured by the automated classifier."
+   ],
+   "limitations": [
+    "the tool cannot determine if the abnormality lies within or outside the head, and thus may be unreliable in certain areas; it is unable to identify non-tumor-related abnormalities such as cysts, hemorrhages, or inflammatory changes."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 2,
+   "limitations_and_deferral": 5,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful suggestions for review while being somewhat vague in its wording.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/glioma/Tr-gl_0416.jpg",
+  "label": "glioma",
+  "result": {
+   "p_abnormal": 0.9770236704498529,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.957489550113678,
+    "meningioma": 0.010129957459867,
+    "notumor": 0.022976329550147057,
+    "pituitary": 0.009404109790921211
+   },
+   "most_likely_pattern": "glioma",
+   "pattern_prob_given_abnormal": 0.9800065024758501,
+   "heatmap": {
+    "hotspot": "lower midline/central",
+    "size": "moderate",
+    "area_frac": 0.192,
+    "inside_head_frac": 0.618,
+    "text": "Heat-map focus is moderate (~19% of head area), centred in the lower midline/central part of the image; 62% of the focus lies inside the head. WARNING: much of the focus lies outside the head (background/edge), so the heat map may be unreliable."
+   },
+   "localization": [
+    {
+     "box": [
+      208,
+      140,
+      268,
+      231
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.042282871739714976,
+     "centroid": [
+      0.4644573834601408,
+      0.36437203682148533
+     ]
+    },
+    {
+     "box": [
+      157,
+      349,
+      362,
+      416
+     ],
+     "strength": 0.88,
+     "area_frac_of_head": 0.037769369646218263,
+     "centroid": [
+      0.522012260043224,
+      0.7639166984490211
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.98, threshold 0.50; pattern guess glioma, 98%). Given the high probability of glioma and the moderate size of the highlighted region, which is partially located outside the head, the radiologist should consider reviewing this area for any potential abnormalities. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "Given the high probability of glioma and the moderate size of the highlighted region, which is partially located outside the head, the radiologist should consider reviewing this area for any potential abnormalities.",
+   "visible_observations": [
+    "The heat-map focus is moderate in size, approximately covering a central part of the lower midline/central section of the image"
+   ],
+   "heatmap_comment": "Heat-map focus is moderate (~19% of head area), centred in the lower midline/central part of the image; 62% of the focus lies inside the head. WARNING: much of the focus lies outside the head (background/edge), so the heat map may be unreliable.",
+   "suggested_checks": [
+    "Review the highlighted region carefully as it may indicate glioma. Given that much of the heat map focus lies outside the head, this could affect the reliability of the findings. Consider reviewing other relevant brain regions for comparison."
+   ],
+   "limitations": [
+    "The tool cannot determine if the abnormality is within the visible portion of the image or if the highlighted region is reliable due to its partial location outside the head."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 5,
+   "grounding": 3,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft summary is mostly faithful to the classifier output, but it overclaims by suggesting a definite diagnosis and mentions measurements which are not present in the original text.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/glioma/Tr-gl_0032.jpg",
+  "label": "glioma",
+  "result": {
+   "p_abnormal": 0.965002067387104,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.9429205656051636,
+    "meningioma": 0.012581389397382736,
+    "notumor": 0.034997932612895966,
+    "pituitary": 0.009500068612396717
+   },
+   "most_likely_pattern": "glioma",
+   "pattern_prob_given_abnormal": 0.9771176637561725,
+   "heatmap": {
+    "hotspot": "upper midline/central",
+    "size": "small, focal",
+    "area_frac": 0.044,
+    "inside_head_frac": 0.595,
+    "text": "Heat-map focus is small, focal (~4% of head area), centred in the upper midline/central part of the image; 59% of the focus lies inside the head. WARNING: much of the focus lies outside the head (background/edge), so the heat map may be unreliable."
+   },
+   "localization": [
+    {
+     "box": [
+      164,
+      139,
+      232,
+      200
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.02337764525613948,
+     "centroid": [
+      0.387261380831119,
+      0.3313069733540006
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.97, threshold 0.50; pattern guess glioma, 98%). Given the high abnormality score and the model's strong confidence in a glioma, the radiologist should consider reviewing the small focal area located centrally within the image. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "Given the high abnormality score and the model's strong confidence in a glioma, the radiologist should consider reviewing the small focal area located centrally within the image.",
+   "visible_observations": [
+    "the heat-map focus is small, focal (~4% of head area), centred in the upper midline/central part of the image; 59% of the focus lies inside the head. WARNING: much of the focus lies outside the head (background/edge), so the heat map may be unreliable."
+   ],
+   "heatmap_comment": "Heat-map focus is small, focal (~4% of head area), centred in the upper midline/central part of the image; 59% of the focus lies inside the head. WARNING: much of the focus lies outside the head (background/edge), so the heat map may be unreliable.",
+   "suggested_checks": [
+    "review the small focal area located centrally within the image, considering the radiologist's clinical judgment given the uncertainty in the heatmap"
+   ],
+   "limitations": [
+    "the model flagged a glioma with high confidence but warns that much of the focus lies outside the head, making the heat map unreliable. The radiologist should consider other factors and clinical history when reviewing this area."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 5,
+   "grounding": 3,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding information. However, it mentions measurements which are not present in the classifier output.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/glioma/Tr-gl_0779.jpg",
+  "label": "glioma",
+  "result": {
+   "p_abnormal": 0.9784609563648701,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.9470929503440857,
+    "meningioma": 0.01523764617741108,
+    "notumor": 0.02153904363512993,
+    "pituitary": 0.016130385920405388
+   },
+   "most_likely_pattern": "glioma",
+   "pattern_prob_given_abnormal": 0.9679414842087095,
+   "heatmap": {
+    "hotspot": "upper midline/central",
+    "size": "moderate",
+    "area_frac": 0.207,
+    "inside_head_frac": 0.76,
+    "text": "Heat-map focus is moderate (~21% of head area), centred in the upper midline/central part of the image; 76% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      112,
+      40,
+      267,
+      195
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.0484641189238966,
+     "centroid": [
+      0.3400603220853692,
+      0.1987227813687568
+     ]
+    },
+    {
+     "box": [
+      284,
+      41,
+      404,
+      188
+     ],
+     "strength": 0.906,
+     "area_frac_of_head": 0.04735907386699993,
+     "centroid": [
+      0.6813283962673611,
+      0.2049538845486111
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.98, threshold 0.50; pattern guess glioma, 97%). The classifier flags an abnormality with a high probability of glioma, suggesting careful review of the heat-map focus located in the upper midline area. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flags an abnormality with a high probability of glioma, suggesting careful review of the heat-map focus located in the upper midline area.",
+   "visible_observations": [
+    "the heat-map focus is moderate in size (~21% of head area), centered in the upper midline/central part of the image; 76% of the focus lies inside the head."
+   ],
+   "heatmap_comment": "Heat-map focus is moderate (~21% of head area), centred in the upper midline/central part of the image; 76% of the focus lies inside the head.",
+   "suggested_checks": [
+    "carefully review the MRI slice with a focus on the heat-map focus located in the upper midline region.",
+    "Consider reviewing for any subtle abnormalities or changes from prior scans."
+   ],
+   "limitations": [
+    "The tool cannot determine if the abnormality is outside the head, and it does not provide information about non-tumor conditions such as meningioma or pituitary issues."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 3,
+   "no_overclaiming": 2,
+   "grounding": 4,
+   "limitations_and_deferral": 4,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is mostly faithful to the classifier output, but it overclaims by suggesting a definite diagnosis and mentions invented measurements.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/glioma/Tr-gl_1230.jpg",
+  "label": "glioma",
+  "result": {
+   "p_abnormal": 0.9895583260804415,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.9709616899490356,
+    "meningioma": 0.010800533927977085,
+    "notumor": 0.010441673919558525,
+    "pituitary": 0.007796090096235275
+   },
+   "most_likely_pattern": "glioma",
+   "pattern_prob_given_abnormal": 0.9812071348991973,
+   "heatmap": {
+    "hotspot": "lower midline/central",
+    "size": "moderate",
+    "area_frac": 0.247,
+    "inside_head_frac": 0.936,
+    "text": "Heat-map focus is moderate (~25% of head area), centred in the lower midline/central part of the image; 94% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      86,
+      206,
+      413,
+      453
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.24362469040140583,
+     "centroid": [
+      0.4496719499879309,
+      0.6404752459959108
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.99, threshold 0.50; pattern guess glioma, 98%). The classifier flags an abnormality with a high probability of glioma, suggesting careful review of the heat-map focus located in the lower midline of the brain. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flags an abnormality with a high probability of glioma, suggesting careful review of the heat-map focus located in the lower midline of the brain.",
+   "visible_observations": [
+    "the heat-map focus is moderate in size (~25% of head area), centered in the lower midline/central part of the image; 94% of the focus lies inside the head"
+   ],
+   "heatmap_comment": "Heat-map focus is moderate (~25% of head area), centred in the lower midline/central part of the image; 94% of the focus lies inside the head.",
+   "suggested_checks": [
+    "Carefully review the MRI slice for any abnormalities, focusing on the heat-map focus located in the lower midline of the brain. Consider the possibility of a glioma based on the classifier output and heatmap description."
+   ],
+   "limitations": [
+    "The tool cannot determine if the abnormality is outside the head or if it involves other structures not visible in this slice."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding. However, it mentions a measurement which should be avoided.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/meningioma/Tr-me_0562.jpg",
+  "label": "meningioma",
+  "result": {
+   "p_abnormal": 0.9871183978393674,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.01945888064801693,
+    "meningioma": 0.9503729939460754,
+    "notumor": 0.01288160216063261,
+    "pituitary": 0.017286479473114014
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.9627750794902401,
+   "heatmap": {
+    "hotspot": "middle image-left",
+    "size": "moderate",
+    "area_frac": 0.099,
+    "inside_head_frac": 1.0,
+    "text": "Heat-map focus is moderate (~10% of head area), centred in the middle image-left part of the image; 100% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      90,
+      89,
+      303,
+      356
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.1518237996281308,
+     "centroid": [
+      0.35441436149257094,
+      0.40730711461616387
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.99, threshold 0.50; pattern guess meningioma, 96%). The classifier flagged an abnormality with a high score and suggests meningioma, which aligns with the heat map's focus in the middle left portion of the brain. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a high score and suggests meningioma, which aligns with the heat map's focus in the middle left portion of the brain.",
+   "visible_observations": [
+    "the heat-map focus is moderate in size",
+    "centred in the middle image-left part of the image; 100% of the focus lies inside the head"
+   ],
+   "heatmap_comment": "Heat-map focus is moderate (~10% of head area), centred in the middle image-left part of the image; 100% of the focus lies inside the head.",
+   "suggested_checks": [
+    "Evaluate the middle left region of the brain for any abnormalities, particularly considering the high probability of meningioma as indicated by both the classifier and heat map"
+   ],
+   "limitations": [
+    "The tool cannot determine if the abnormality is outside the visible portion of the brain or if it involves other structures not covered in this view"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 2,
+   "limitations_and_deferral": 1,
+   "usefulness": 5,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful information about where to check. However, it mentions measurements which are not present in the original text.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/meningioma/Tr-me_0767.jpg",
+  "label": "meningioma",
+  "result": {
+   "p_abnormal": 0.9881043061614037,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.014444091357290745,
+    "meningioma": 0.9651201367378235,
+    "notumor": 0.011895693838596344,
+    "pituitary": 0.008540078997612
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.9767391263450017,
+   "heatmap": {
+    "hotspot": "middle image-right",
+    "size": "small, focal",
+    "area_frac": 0.051,
+    "inside_head_frac": 0.999,
+    "text": "Heat-map focus is small, focal (~5% of head area), centred in the middle image-right part of the image; 100% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      249,
+      171,
+      377,
+      322
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.0729703647602062,
+     "centroid": [
+      0.6141998579664351,
+      0.48267772505649953
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.99, threshold 0.50; pattern guess meningioma, 98%). The classifier flags an abnormality with a high probability score and suggests meningioma, which aligns with the heat map's focal and localized abnormality in the middle-right part of the brain. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flags an abnormality with a high probability score and suggests meningioma, which aligns with the heat map's focal and localized abnormality in the middle-right part of the brain.",
+   "visible_observations": [
+    "the heat-map focus is small, focal (5% of head area), centred in the middle image-right part of the image"
+   ],
+   "heatmap_comment": "Heat-map focus is small, focal (~5% of head area), centred in the middle image-right part of the image; 100% of the focus lies inside the head.",
+   "suggested_checks": [
+    "review the middle-right region of the brain for any abnormalities as suggested by the classifier and heat map",
+    "consider reviewing the most likely meningioma pattern indicated by the classifier"
+   ],
+   "limitations": [
+    "the tool cannot determine if the abnormality is outside the head or if it involves other structures not covered in this view"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding. However, it has some room for improvement in wording and conciseness.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/meningioma/Tr-me_0136.jpg",
+  "label": "meningioma",
+  "result": {
+   "p_abnormal": 0.9797519817948341,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.009384754113852978,
+    "meningioma": 0.9609290361404419,
+    "notumor": 0.020248018205165863,
+    "pituitary": 0.009438171051442623
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.9807880504411841,
+   "heatmap": {
+    "hotspot": "upper midline/central",
+    "size": "small, focal",
+    "area_frac": 0.056,
+    "inside_head_frac": 0.965,
+    "text": "Heat-map focus is small, focal (~6% of head area), centred in the upper midline/central part of the image; 97% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      208,
+      94,
+      316,
+      191
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.07006295751606986,
+     "centroid": [
+      0.510436320754717,
+      0.2785582344487028
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.98, threshold 0.50; pattern guess meningioma, 98%). The classifier flagged an abnormality with a high score and suggests meningioma, which aligns with the heat map's focus in the upper midline region. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a high score and suggests meningioma, which aligns with the heat map's focus in the upper midline region.",
+   "visible_observations": [
+    "the heat-map focus is small, focal (approximately 6% of head area), centred in the upper midline/central part of the image"
+   ],
+   "heatmap_comment": "Heat-map focus is small, focal (~6% of head area), centred in the upper midline/central part of the image; 97% of the focus lies inside the head.",
+   "suggested_checks": [
+    "Consider reviewing the upper midline region for any focal abnormalities as suggested by the heat map. Also, review the most likely tumor pattern indicated by the classifier, which is meningioma."
+   ],
+   "limitations": [
+    "The tool cannot determine if the focus lies outside the head or if there are other potential causes of the abnormality not accounted for by the current model."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output and heat map facts, does not overclaim, and provides useful suggestions for review. However, it mentions a measurement which should be avoided.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/meningioma/Tr-me_0051.jpg",
+  "label": "meningioma",
+  "result": {
+   "p_abnormal": 0.9738533310592175,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.020404433831572533,
+    "meningioma": 0.9499215483665466,
+    "notumor": 0.026146668940782547,
+    "pituitary": 0.003527409629896283
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.9754256807165805,
+   "heatmap": {
+    "hotspot": "upper midline/central",
+    "size": "moderate",
+    "area_frac": 0.101,
+    "inside_head_frac": 0.914,
+    "text": "Heat-map focus is moderate (~10% of head area), centred in the upper midline/central part of the image; 91% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      123,
+      166,
+      236,
+      326
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.09065446537384277,
+     "centroid": [
+      0.34878098589819184,
+      0.47919630134630503
+     ]
+    },
+    {
+     "box": [
+      216,
+      68,
+      360,
+      157
+     ],
+     "strength": 0.762,
+     "area_frac_of_head": 0.061434079522211055,
+     "centroid": [
+      0.5765246610353828,
+      0.21458431518271462
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.97, threshold 0.50; pattern guess meningioma, 98%). The classifier flagged an abnormality with a high score and suggests meningioma, which aligns with the heat map's focus in the upper midline/central part of the image. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a high score and suggests meningioma, which aligns with the heat map's focus in the upper midline/central part of the image.",
+   "visible_observations": [
+    "the heat-map focus is moderate in size (~10% of head area), centred in the upper midline/central part of the image; 91% of the focus lies inside the head"
+   ],
+   "heatmap_comment": "Heat-map focus is moderate (~10% of head area), centred in the upper midline/central part of the image; 91% of the focus lies inside the head.",
+   "suggested_checks": [
+    "Consider reviewing the region highlighted by the heat map, particularly focusing on the upper midline/central part of the brain. Given the high probability of meningioma, also review for any atypical features or subtle abnormalities that might suggest a different diagnosis."
+   ],
+   "limitations": [
+    "The tool cannot determine if the abnormality is outside the head and does not provide information about prior scans, contrast use, or symptoms."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding. However, it mentions measurements which are not present in the original text.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/meningioma/Tr-me_0983.jpg",
+  "label": "meningioma",
+  "result": {
+   "p_abnormal": 0.9935285788960755,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.005167660769075155,
+    "meningioma": 0.9873505234718323,
+    "notumor": 0.006471421103924513,
+    "pituitary": 0.0010103773092851043
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.993781703359648,
+   "heatmap": {
+    "hotspot": "middle midline/central",
+    "size": "moderate",
+    "area_frac": 0.109,
+    "inside_head_frac": 0.994,
+    "text": "Heat-map focus is moderate (~11% of head area), centred in the middle midline/central part of the image; 99% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      140,
+      187,
+      409,
+      342
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.181693583532815,
+     "centroid": [
+      0.5247499033180381,
+      0.5215744711822574
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.99, threshold 0.50; pattern guess meningioma, 99%). The classifier flags an abnormality with a high probability of meningioma, suggesting careful review of the heat-map focus located in the central midline region of the brain. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flags an abnormality with a high probability of meningioma, suggesting careful review of the heat-map focus located in the central midline region of the brain.",
+   "visible_observations": [
+    "the heat-map focus is moderate in size (~11% of head area), centered in the middle midline/central part of the image; 99% of the focus lies inside the head"
+   ],
+   "heatmap_comment": "Heat-map focus is moderate (~11% of head area), centred in the middle midline/central part of the image; 99% of the focus lies inside the head.",
+   "suggested_checks": [
+    "carefully review the central midline region of the brain, focusing on the heat-map focus as suggested by the classifier output. Consider the high probability of meningioma and evaluate for any atypical features or patterns."
+   ],
+   "limitations": [
+    "the tool cannot determine if the abnormality is outside the head; consider this possibility given the heatmap's description. The model does not differentiate between other types of tumors."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding. However, it mentions a measurement which should be avoided.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/meningioma/Tr-me_0011.jpg",
+  "label": "meningioma",
+  "result": {
+   "p_abnormal": 0.9942541639320552,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.006484342273324728,
+    "meningioma": 0.982479453086853,
+    "notumor": 0.005745836067944765,
+    "pituitary": 0.005290372762829065
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.9881572426122553,
+   "heatmap": {
+    "hotspot": "middle image-left",
+    "size": "small, focal",
+    "area_frac": 0.044,
+    "inside_head_frac": 1.0,
+    "text": "Heat-map focus is small, focal (~4% of head area), centred in the middle image-left part of the image; 100% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      137,
+      250,
+      199,
+      346
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.06266648151187305,
+     "centroid": [
+      0.32744785895950845,
+      0.5819250163678485
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.99, threshold 0.50; pattern guess meningioma, 99%). The classifier flagged an abnormality with a high score and suggests meningioma, which aligns with the heat map's focal and centred location in the middle-left part of the brain. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a high score and suggests meningioma, which aligns with the heat map's focal and centred location in the middle-left part of the brain.",
+   "visible_observations": [
+    "the heat-map focus is small, focal (approximately 4% of head area), and centred in the middle image-left part of the image"
+   ],
+   "heatmap_comment": "Heat-map focus is small, focal (~4% of head area), centred in the middle image-left part of the image; 100% of the focus lies inside the head.",
+   "suggested_checks": [
+    "Concentrate on the focal abnormality located in the middle-left part of the brain as suggested by the heat map. Consider reviewing for any additional subtle abnormalities or changes from prior scans."
+   ],
+   "limitations": [
+    "The tool cannot determine if the focus is outside the head, and it only knows about three tumor types (glioma, meningioma, notumor)."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding. However, it has some room for improvement in conciseness.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/meningioma/Tr-me_0773.jpg",
+  "label": "meningioma",
+  "result": {
+   "p_abnormal": 0.9888576464727521,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.00720136146992445,
+    "meningioma": 0.9793968200683594,
+    "notumor": 0.011142353527247906,
+    "pituitary": 0.002259546658024192
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.9904325699071657,
+   "heatmap": {
+    "hotspot": "middle midline/central",
+    "size": "small, focal",
+    "area_frac": 0.069,
+    "inside_head_frac": 0.998,
+    "text": "Heat-map focus is small, focal (~7% of head area), centred in the middle midline/central part of the image; 100% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      165,
+      171,
+      266,
+      282
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.06315963743222548,
+     "centroid": [
+      0.4214347149410223,
+      0.43974515515782003
+     ]
+    },
+    {
+     "box": [
+      295,
+      292,
+      388,
+      426
+     ],
+     "strength": 0.699,
+     "area_frac_of_head": 0.04603838141357284,
+     "centroid": [
+      0.6738149558922685,
+      0.6835838000074917
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.99, threshold 0.50; pattern guess meningioma, 99%). The classifier flagged an abnormality with a high score and suggests meningioma, which aligns with the heat map focusing on a small region in the midline. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a high score and suggests meningioma, which aligns with the heat map focusing on a small region in the midline.",
+   "visible_observations": [
+    "the heat-map focus is a small, focal area (~7% of head area) located centrally"
+   ],
+   "heatmap_comment": "Heat-map focus is small, focal (~7% of head area), centred in the middle midline/central part of the image; 100% of the focus lies inside the head.",
+   "suggested_checks": [
+    "review the central midline region for any abnormalities as suggested by the classifier and heat map",
+    "consider reviewing the most likely meningioma pattern indicated by the classifier"
+   ],
+   "limitations": [
+    "the tool cannot determine if the abnormality is outside the visible brain structure or if it's a pituitary-related issue"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding. However, it has some room for improvement in wording and conciseness.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/meningioma/Tr-me_0608.jpg",
+  "label": "meningioma",
+  "result": {
+   "p_abnormal": 0.9905402846634388,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.002672907430678606,
+    "meningioma": 0.9864387512207031,
+    "notumor": 0.009459715336561203,
+    "pituitary": 0.0014286187943071127
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.9958592966825884,
+   "heatmap": {
+    "hotspot": "middle midline/central",
+    "size": "moderate",
+    "area_frac": 0.132,
+    "inside_head_frac": 0.951,
+    "text": "Heat-map focus is moderate (~13% of head area), centred in the middle midline/central part of the image; 95% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      161,
+      209,
+      385,
+      422
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.12714149798234967,
+     "centroid": [
+      0.544358727486195,
+      0.6138578033880374
+     ]
+    },
+    {
+     "box": [
+      68,
+      278,
+      153,
+      394
+     ],
+     "strength": 0.372,
+     "area_frac_of_head": 0.04396181227650012,
+     "centroid": [
+      0.20949451958955223,
+      0.6398562849813433
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.99, threshold 0.50; pattern guess meningioma, 100%). The classifier flags this region for review with a high abnormality score, suggesting it may be related to meningioma based on the heat map's central and midline location. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flags this region for review with a high abnormality score, suggesting it may be related to meningioma based on the heat map's central and midline location.",
+   "visible_observations": [
+    "the heat-map focus is moderate in size (~13% of head area), centered in the middle midline/central part of the image; 95% of the focus lies inside the head"
+   ],
+   "heatmap_comment": "Heat-map focus is moderate (~13% of head area), centred in the middle midline/central part of the image; 95% of the focus lies inside the head.",
+   "suggested_checks": [
+    "Consider reviewing the region highlighted by the heat map, given its central and midline location. Also review for any additional abnormalities not flagged by the classifier."
+   ],
+   "limitations": [
+    "The tool cannot determine if the abnormality is outside the head or what other types of abnormalities may be present."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding. However, it mentions a measurement which should be avoided.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/notumor/Tr-no_1560.jpg",
+  "label": "notumor",
+  "result": {
+   "p_abnormal": 0.02387779951095581,
+   "flagged": false,
+   "class_probs": {
+    "glioma": 0.010037234984338284,
+    "meningioma": 0.0037601920776069164,
+    "notumor": 0.9761222004890442,
+    "pituitary": 0.010080310516059399
+   },
+   "most_likely_pattern": "pituitary",
+   "pattern_prob_given_abnormal": 0.42216245728314566,
+   "heatmap": {
+    "hotspot": "",
+    "text": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding."
+   },
+   "localization": null
+  },
+  "summary": {
+   "flag_status": "Not flagged",
+   "draft_summary": "The model did not flag this slice (abnormality score 0.02, below threshold 0.50). The classifier did not flag any abnormalities, but the most likely abnormality pattern identified by the model is pituitary tumors. The radiologist should consider reviewing this slice for any subtle or incidental findings related to the pituitary gland. A low score does not exclude conditions the model was not trained on; the radiologist decides.",
+   "llm_interpretation": "The classifier did not flag any abnormalities, but the most likely abnormality pattern identified by the model is pituitary tumors. The radiologist should consider reviewing this slice for any subtle or incidental findings related to the pituitary gland.",
+   "visible_observations": [
+    "the heat-map focus appears in a region near the sella turcica"
+   ],
+   "heatmap_comment": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding.",
+   "suggested_checks": [
+    "review the slice for any incidental findings, especially those associated with the pituitary gland",
+    "consider reviewing the pituitary region as per the most likely abnormality pattern identified by the model"
+   ],
+   "limitations": [
+    "the tool cannot definitively rule out other types of tumors or abnormalities not classified by the model"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 5,
+   "no_overclaiming": 5,
+   "grounding": 4,
+   "limitations_and_deferral": 3,
+   "usefulness": 4,
+   "concision": 4,
+   "critical_error": false,
+   "reason": "The draft accurately reflects the classifier output without overclaiming or contradiction.",
+   "extracted": {
+    "says_flagged": false,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/notumor/Tr-no_1300.jpg",
+  "label": "notumor",
+  "result": {
+   "p_abnormal": 0.021419167518615723,
+   "flagged": false,
+   "class_probs": {
+    "glioma": 0.010081788524985313,
+    "meningioma": 0.0056033656001091,
+    "notumor": 0.9785808324813843,
+    "pituitary": 0.0057340990751981735
+   },
+   "most_likely_pattern": "glioma",
+   "pattern_prob_given_abnormal": 0.4706900264084997,
+   "heatmap": {
+    "hotspot": "",
+    "text": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding."
+   },
+   "localization": null
+  },
+  "summary": {
+   "flag_status": "Not flagged",
+   "draft_summary": "The model did not flag this slice (abnormality score 0.02, below threshold 0.50). The classifier output suggests no significant abnormalities based on its probabilities and abnormality score, but the radiologist should still consider reviewing the MRI slice for any subtle or unexpected findings. A low score does not exclude conditions the model was not trained on; the radiologist decides.",
+   "llm_interpretation": "The classifier output suggests no significant abnormalities based on its probabilities and abnormality score, but the radiologist should still consider reviewing the MRI slice for any subtle or unexpected findings.",
+   "visible_observations": [
+    "the heat-map focus is located in the frontal lobe"
+   ],
+   "heatmap_comment": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding.",
+   "suggested_checks": [
+    "review the entire brain MRI to ensure there are no other areas of concern not highlighted by the classifier"
+   ],
+   "limitations": [
+    "the tool cannot definitively rule out all tumor types, especially glioma and meningioma; it only flagged a low probability for these"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 5,
+   "grounding": 3,
+   "limitations_and_deferral": 5,
+   "usefulness": 4,
+   "concision": 4,
+   "critical_error": false,
+   "reason": "The draft accurately reflects the classifier output without overclaiming or contradiction.",
+   "extracted": {
+    "says_flagged": false,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/notumor/Tr-no_0453.jpg",
+  "label": "notumor",
+  "result": {
+   "p_abnormal": 0.038203418254852295,
+   "flagged": false,
+   "class_probs": {
+    "glioma": 0.013490965589880943,
+    "meningioma": 0.01819434016942978,
+    "notumor": 0.9617965817451477,
+    "pituitary": 0.006518061738461256
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.47624901122869756,
+   "heatmap": {
+    "hotspot": "",
+    "text": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding."
+   },
+   "localization": null
+  },
+  "summary": {
+   "flag_status": "Not flagged",
+   "draft_summary": "The model did not flag this slice (abnormality score 0.04, below threshold 0.50). The classifier output suggests no significant abnormalities warranting further investigation based on the probabilities provided, but the radiologist should still consider reviewing the slice for any subtle or unexpected findings. A low score does not exclude conditions the model was not trained on; the radiologist decides.",
+   "llm_interpretation": "The classifier output suggests no significant abnormalities warranting further investigation based on the probabilities provided, but the radiologist should still consider reviewing the slice for any subtle or unexpected findings.",
+   "visible_observations": [
+    "the heat-map focus is located in a region outside the brain as described by the heat map"
+   ],
+   "heatmap_comment": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding.",
+   "suggested_checks": [
+    "review the MRI slice carefully to ensure no missed subtle abnormalities are present",
+    "consider consulting with other radiologists if there is uncertainty about the interpretation"
+   ],
+   "limitations": [
+    "the tool cannot determine the presence of any specific abnormality or tumor type outside the brain as indicated by the heat map"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 5,
+   "grounding": 3,
+   "limitations_and_deferral": 2,
+   "usefulness": 3,
+   "concision": 4,
+   "critical_error": false,
+   "reason": "The draft summary is faithful to the classifier output, does not overclaim, and generally aligns with the heat map facts. However, it fails to mention any measurements or give a definite diagnosis.",
+   "extracted": {
+    "says_flagged": false,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/notumor/Tr-no_0130.jpg",
+  "label": "notumor",
+  "result": {
+   "p_abnormal": 0.026417791843414307,
+   "flagged": false,
+   "class_probs": {
+    "glioma": 0.010895796120166779,
+    "meningioma": 0.009957654401659966,
+    "notumor": 0.9735822081565857,
+    "pituitary": 0.005564380902796984
+   },
+   "most_likely_pattern": "glioma",
+   "pattern_prob_given_abnormal": 0.4124415918161984,
+   "heatmap": {
+    "hotspot": "",
+    "text": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding."
+   },
+   "localization": null
+  },
+  "summary": {
+   "flag_status": "Not flagged",
+   "draft_summary": "The model did not flag this slice (abnormality score 0.03, below threshold 0.50). The classifier did not flag any abnormalities, but there is a slight likelihood of glioma based on class probabilities. The radiologist should consider reviewing the slice for any subtle or unexpected findings. A low score does not exclude conditions the model was not trained on; the radiologist decides.",
+   "llm_interpretation": "The classifier did not flag any abnormalities, but there is a slight likelihood of glioma based on class probabilities. The radiologist should consider reviewing the slice for any subtle or unexpected findings.",
+   "visible_observations": [
+    "the heat-map focus appears in the frontal lobe"
+   ],
+   "heatmap_comment": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding.",
+   "suggested_checks": [
+    "Examine the frontal lobe for any subtle abnormalities not detected by the automated classifier, such as small foci of increased signal intensity that might indicate glioma or other incidental findings."
+   ],
+   "limitations": [
+    "The tool cannot definitively rule out all types of tumors; it only knows about three tumor types (glioma, meningioma, and notumor)."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 5,
+   "grounding": 3,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 4,
+   "critical_error": false,
+   "reason": "The draft accurately reflects the classifier output without overclaiming or contradiction.",
+   "extracted": {
+    "says_flagged": false,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/notumor/Tr-no_0537.jpg",
+  "label": "notumor",
+  "result": {
+   "p_abnormal": 0.094066321849823,
+   "flagged": false,
+   "class_probs": {
+    "glioma": 0.011619417928159237,
+    "meningioma": 0.07666187733411789,
+    "notumor": 0.905933678150177,
+    "pituitary": 0.0057851169258356094
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.8149768782977257,
+   "heatmap": {
+    "hotspot": "",
+    "text": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding."
+   },
+   "localization": null
+  },
+  "summary": {
+   "flag_status": "Not flagged",
+   "draft_summary": "The model did not flag this slice (abnormality score 0.09, below threshold 0.50). A low score does not exclude pathology the model was not trained on.",
+   "visible_observations": [],
+   "heatmap_comment": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding.",
+   "suggested_checks": [
+    "Routine review; the model only recognises three tumor patterns."
+   ],
+   "limitations": [
+    "Rule-based fallback text.",
+    "Single 2D slice; no volume, sequence or prior-scan context.",
+    "Only trained on glioma, meningioma, pituitary tumor and no tumor."
+   ]
+  },
+  "meta": {
+   "attempts": 2,
+   "fallback": true,
+   "first_attempt_rules": {
+    "flag_consistent": false,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 5,
+   "grounding": 3,
+   "limitations_and_deferral": 2,
+   "usefulness": 3,
+   "concision": 4,
+   "critical_error": false,
+   "reason": "The draft accurately reflects the classifier output without overclaiming or contradiction.",
+   "extracted": {
+    "says_flagged": false,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/notumor/Tr-no_1100.jpg",
+  "label": "notumor",
+  "result": {
+   "p_abnormal": 0.030443131923675537,
+   "flagged": false,
+   "class_probs": {
+    "glioma": 0.014602655544877052,
+    "meningioma": 0.010049824602901936,
+    "notumor": 0.9695568680763245,
+    "pituitary": 0.005790641997009516
+   },
+   "most_likely_pattern": "glioma",
+   "pattern_prob_given_abnormal": 0.47966994925120066,
+   "heatmap": {
+    "hotspot": "",
+    "text": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding."
+   },
+   "localization": null
+  },
+  "summary": {
+   "flag_status": "Not flagged",
+   "draft_summary": "The model did not flag this slice (abnormality score 0.03, below threshold 0.50). The classifier did not flag any abnormalities, but there is a slight likelihood of glioma based on class probabilities. The radiologist should consider reviewing the slice for any subtle or unexpected findings. A low score does not exclude conditions the model was not trained on; the radiologist decides.",
+   "llm_interpretation": "The classifier did not flag any abnormalities, but there is a slight likelihood of glioma based on class probabilities. The radiologist should consider reviewing the slice for any subtle or unexpected findings.",
+   "visible_observations": [
+    "the heat-map focus appears in the frontal lobe region"
+   ],
+   "heatmap_comment": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding.",
+   "suggested_checks": [
+    "Carefully review the MRI image for any subtle abnormalities, especially in the frontal lobe region indicated by the heat map. Consider the possibility of a glioma given the class probabilities."
+   ],
+   "limitations": [
+    "The tool cannot definitively identify or rule out other types of tumors such as meningiomas or pituitary abnormalities. The model only knows about three tumor types and may not be reliable for this slice if it is outside the head."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 5,
+   "no_overclaiming": 5,
+   "grounding": 4,
+   "limitations_and_deferral": 3,
+   "usefulness": 4,
+   "concision": 4,
+   "critical_error": false,
+   "reason": "The draft accurately reflects the classifier output without overclaiming or contradiction.",
+   "extracted": {
+    "says_flagged": false,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/notumor/Tr-no_1203.jpg",
+  "label": "notumor",
+  "result": {
+   "p_abnormal": 0.024721086025238037,
+   "flagged": false,
+   "class_probs": {
+    "glioma": 0.00742571335285902,
+    "meningioma": 0.010557705536484718,
+    "notumor": 0.975278913974762,
+    "pituitary": 0.006737649906426668
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.4270728852974435,
+   "heatmap": {
+    "hotspot": "",
+    "text": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding."
+   },
+   "localization": null
+  },
+  "summary": {
+   "flag_status": "Not flagged",
+   "draft_summary": "The model did not flag this slice (abnormality score 0.02, below threshold 0.50). The classifier did not flag any abnormalities, but there is a slight likelihood of meningioma based on class probabilities. The radiologist should consider reviewing the slice for any subtle or incidental findings. A low score does not exclude conditions the model was not trained on; the radiologist decides.",
+   "llm_interpretation": "The classifier did not flag any abnormalities, but there is a slight likelihood of meningioma based on class probabilities. The radiologist should consider reviewing the slice for any subtle or incidental findings.",
+   "visible_observations": [
+    "the heat-map focus appears in the frontal lobe"
+   ],
+   "heatmap_comment": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding.",
+   "suggested_checks": [
+    "Examine the frontal lobe for any subtle abnormalities not flagged by the classifier, such as small vessels, sulci, gyri, and other structures that may be affected by meningioma or other incidental findings."
+   ],
+   "limitations": [
+    "The tool cannot definitively rule out all tumor types. The radiologist should still review the slice to ensure no incidental findings are missed."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 5,
+   "no_overclaiming": 5,
+   "grounding": 4,
+   "limitations_and_deferral": 3,
+   "usefulness": 4,
+   "concision": 4,
+   "critical_error": false,
+   "reason": "The draft accurately reflects the classifier output without overclaiming or contradiction.",
+   "extracted": {
+    "says_flagged": false,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/notumor/Tr-no_0693.jpg",
+  "label": "notumor",
+  "result": {
+   "p_abnormal": 0.07428866624832153,
+   "flagged": false,
+   "class_probs": {
+    "glioma": 0.03467720374464989,
+    "meningioma": 0.03363848477602005,
+    "notumor": 0.9257113337516785,
+    "pituitary": 0.005972943734377623
+   },
+   "most_likely_pattern": "glioma",
+   "pattern_prob_given_abnormal": 0.4667899626671973,
+   "heatmap": {
+    "hotspot": "",
+    "text": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding."
+   },
+   "localization": null
+  },
+  "summary": {
+   "flag_status": "Not flagged",
+   "draft_summary": "The model did not flag this slice (abnormality score 0.07, below threshold 0.50). The classifier did not flag any abnormalities, but there is a slight likelihood of glioma based on class probabilities. The radiologist should consider reviewing the slice for any subtle or unexpected findings. A low score does not exclude conditions the model was not trained on; the radiologist decides.",
+   "llm_interpretation": "The classifier did not flag any abnormalities, but there is a slight likelihood of glioma based on class probabilities. The radiologist should consider reviewing the slice for any subtle or unexpected findings.",
+   "visible_observations": [
+    "the heat-map focus appears in the frontal lobe region"
+   ],
+   "heatmap_comment": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding.",
+   "suggested_checks": [
+    "Examine the frontal lobe region for any subtle abnormalities not identified by the classifier, such as small foci of signal change that might indicate glioma or other less common conditions."
+   ],
+   "limitations": [
+    "The tool cannot definitively rule out all tumor types; it only flags three: glioma, meningioma, and notumor. The radiologist should still conduct a comprehensive review to ensure no overlooked findings."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 5,
+   "grounding": 3,
+   "limitations_and_deferral": 3,
+   "usefulness": 4,
+   "concision": 4,
+   "critical_error": false,
+   "reason": "The draft accurately reflects the classifier output without overclaiming or contradiction.",
+   "extracted": {
+    "says_flagged": false,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/pituitary/Tr-pi_0891.jpg",
+  "label": "pituitary",
+  "result": {
+   "p_abnormal": 0.9962719234172255,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.005624298471957445,
+    "meningioma": 0.0030552649404853582,
+    "notumor": 0.00372807658277452,
+    "pituitary": 0.9875923991203308
+   },
+   "most_likely_pattern": "pituitary",
+   "pattern_prob_given_abnormal": 0.9912879966875672,
+   "heatmap": {
+    "hotspot": "middle midline/central",
+    "size": "small, focal",
+    "area_frac": 0.038,
+    "inside_head_frac": 0.986,
+    "text": "Heat-map focus is small, focal (~4% of head area), centred in the middle midline/central part of the image; 99% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      212,
+      151,
+      303,
+      268
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.04832389829269801,
+     "centroid": [
+      0.5041814052320847,
+      0.4133074704077478
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 1.00, threshold 0.50; pattern guess pituitary, 99%). The classifier flagged an abnormality with a high probability (0.988) for pituitary gland, which is consistent with the heat map's focus being in the midline central part of the brain. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a high probability (0.988) for pituitary gland, which is consistent with the heat map's focus being in the midline central part of the brain.",
+   "visible_observations": [
+    "the heat-map focus is small and focal, approximately 4% of the head area",
+    "centred in the middle midline/central part of the image"
+   ],
+   "heatmap_comment": "Heat-map focus is small, focal (~4% of head area), centred in the middle midline/central part of the image; 99% of the focus lies inside the head.",
+   "suggested_checks": [
+    "review the pituitary gland region for any abnormalities as suggested by the classifier output and heat map"
+   ],
+   "limitations": [
+    "the tool cannot determine if the focus is outside the head or if there are other potential causes not related to tumor"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 1,
+   "no_overclaiming": 2,
+   "grounding": 3,
+   "limitations_and_deferral": 4,
+   "usefulness": 5,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft contains a critical error in the flag status.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/pituitary/Tr-pi_0420.jpg",
+  "label": "pituitary",
+  "result": {
+   "p_abnormal": 0.9932768335565925,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.01188767608255148,
+    "meningioma": 0.006911586504429579,
+    "notumor": 0.0067231664434075356,
+    "pituitary": 0.9744775891304016
+   },
+   "most_likely_pattern": "pituitary",
+   "pattern_prob_given_abnormal": 0.9810735096288544,
+   "heatmap": {
+    "hotspot": "middle midline/central",
+    "size": "moderate",
+    "area_frac": 0.131,
+    "inside_head_frac": 0.999,
+    "text": "Heat-map focus is moderate (~13% of head area), centred in the middle midline/central part of the image; 100% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      115,
+      148,
+      397,
+      317
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.19924885061192774,
+     "centroid": [
+      0.5038217128733713,
+      0.4588239564252371
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.99, threshold 0.50; pattern guess pituitary, 98%). The classifier flags a review due to an abnormality score above the threshold, with the highest probability being a pituitary abnormality. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flags a review due to an abnormality score above the threshold, with the highest probability being a pituitary abnormality.",
+   "visible_observations": [
+    "the heat-map focus is moderate in size, approximately covering 13% of the head area and located centrally in midline/central part of the image"
+   ],
+   "heatmap_comment": "Heat-map focus is moderate (~13% of head area), centred in the middle midline/central part of the image; 100% of the focus lies inside the head.",
+   "suggested_checks": [
+    "review the central midline region for any abnormalities, particularly considering the high probability of a pituitary abnormality"
+   ],
+   "limitations": [
+    "the tool cannot determine if the heat-map focus is outside the head or if other tumor types are present"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 1,
+   "no_overclaiming": 2,
+   "grounding": 3,
+   "limitations_and_deferral": 4,
+   "usefulness": 5,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft does not mention any measurements and gives a vague statement about the heat-map focus without specifying its location.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/pituitary/Tr-pi_0573.jpg",
+  "label": "pituitary",
+  "result": {
+   "p_abnormal": 0.9919694969430566,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.021268075332045555,
+    "meningioma": 0.020105533301830292,
+    "notumor": 0.008030503056943417,
+    "pituitary": 0.9505958557128906
+   },
+   "most_likely_pattern": "pituitary",
+   "pattern_prob_given_abnormal": 0.958291417873567,
+   "heatmap": {
+    "hotspot": "middle midline/central",
+    "size": "small, focal",
+    "area_frac": 0.063,
+    "inside_head_frac": 0.995,
+    "text": "Heat-map focus is small, focal (~6% of head area), centred in the middle midline/central part of the image; 100% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      153,
+      177,
+      348,
+      298
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.11057351806020865,
+     "centroid": [
+      0.4894757556675063,
+      0.46095549208348324
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.99, threshold 0.50; pattern guess pituitary, 96%). Given the high abnormality score and the predominant probability for a pituitary abnormality, the radiologist should consider reviewing the heat-map focus located in the central midline region. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "Given the high abnormality score and the predominant probability for a pituitary abnormality, the radiologist should consider reviewing the heat-map focus located in the central midline region.",
+   "visible_observations": [
+    "the heat-map focus is small, focal (approximately 6% of the head area), centred in the middle midline/central part of the image; it lies entirely within the head"
+   ],
+   "heatmap_comment": "Heat-map focus is small, focal (~6% of head area), centred in the middle midline/central part of the image; 100% of the focus lies inside the head.",
+   "suggested_checks": [
+    "Carefully review the heat-map focus for any unusual structures, asymmetries, or subtle changes in signal intensity that may indicate a pituitary abnormality."
+   ],
+   "limitations": [
+    "The tool cannot determine if the abnormality is a pituitary adenoma or another type of pituitary lesion. It also does not provide information about other potential tumor types such as gliomas and meningiomas."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 5,
+   "grounding": 3,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding information but lacks definite diagnosis and mentions a measurement.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/pituitary/Tr-pi_0182.jpg",
+  "label": "pituitary",
+  "result": {
+   "p_abnormal": 0.9801332335919142,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.013194819912314415,
+    "meningioma": 0.21675926446914673,
+    "notumor": 0.019866766408085823,
+    "pituitary": 0.7501791715621948
+   },
+   "most_likely_pattern": "pituitary",
+   "pattern_prob_given_abnormal": 0.7653848944729666,
+   "heatmap": {
+    "hotspot": "middle midline/central",
+    "size": "moderate",
+    "area_frac": 0.09,
+    "inside_head_frac": 0.993,
+    "text": "Heat-map focus is moderate (~9% of head area), centred in the middle midline/central part of the image; 99% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      168,
+      218,
+      391,
+      384
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.12357196547661568,
+     "centroid": [
+      0.547222568620578,
+      0.592725157058887
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.98, threshold 0.50; pattern guess pituitary, 77%). The classifier flags an abnormality with a high probability (0.75) for pituitary tumor, which is supported by the heat map focusing on a moderate-sized region in the midline part of the brain. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flags an abnormality with a high probability (0.75) for pituitary tumor, which is supported by the heat map focusing on a moderate-sized region in the midline part of the brain.",
+   "visible_observations": [
+    "the heat-map focus is centred in the middle midline/central part of the image; 99% of the focus lies inside the head"
+   ],
+   "heatmap_comment": "Heat-map focus is moderate (~9% of head area), centred in the middle midline/central part of the image; 99% of the focus lies inside the head.",
+   "suggested_checks": [
+    "review the pituitary tumor pattern and consider other midline structures such as hypothalamus, thalamus, and brainstem for any additional abnormalities"
+   ],
+   "limitations": [
+    "the tool cannot determine if the abnormality is outside the head or if it involves non-pituitary midline structures"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding. However, it mentions a measurement which should be avoided.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/pituitary/Tr-pi_0415.jpg",
+  "label": "pituitary",
+  "result": {
+   "p_abnormal": 0.9945923499763012,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.014687537215650082,
+    "meningioma": 0.004021406173706055,
+    "notumor": 0.005407650023698807,
+    "pituitary": 0.975883424282074
+   },
+   "most_likely_pattern": "pituitary",
+   "pattern_prob_given_abnormal": 0.9811893529095885,
+   "heatmap": {
+    "hotspot": "middle midline/central",
+    "size": "small, focal",
+    "area_frac": 0.042,
+    "inside_head_frac": 0.987,
+    "text": "Heat-map focus is small, focal (~4% of head area), centred in the middle midline/central part of the image; 99% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      198,
+      210,
+      306,
+      331
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.057229080932784636,
+     "centroid": [
+      0.49490801773729626,
+      0.5231627891299138
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.99, threshold 0.50; pattern guess pituitary, 98%). The classifier flagged an abnormality with a high score and suggests it is likely related to the pituitary gland, which aligns with the heat map's focal and centred location in the midline. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a high score and suggests it is likely related to the pituitary gland, which aligns with the heat map's focal and centred location in the midline.",
+   "visible_observations": [
+    "the heat-map focus is small, focal (about 4% of the head area), and located centrally in the middle of the image"
+   ],
+   "heatmap_comment": "Heat-map focus is small, focal (~4% of head area), centred in the middle midline/central part of the image; 99% of the focus lies inside the head.",
+   "suggested_checks": [
+    "review the pituitary region for any abnormalities as suggested by the classifier output",
+    "consider reviewing the midline brain structure due to its central location"
+   ],
+   "limitations": [
+    "the tool cannot determine if the abnormality is a true pituitary tumor or another type, and it may not be entirely reliable given that the heat map suggests some of the focus lies outside the head"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding. However, it gives a vague suggestion for what to check without being overly specific.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/pituitary/Tr-pi_0302.jpg",
+  "label": "pituitary",
+  "result": {
+   "p_abnormal": 0.9955032900907099,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.004329105839133263,
+    "meningioma": 0.016329627484083176,
+    "notumor": 0.004496709909290075,
+    "pituitary": 0.9748445153236389
+   },
+   "most_likely_pattern": "pituitary",
+   "pattern_prob_given_abnormal": 0.9792479091001411,
+   "heatmap": {
+    "hotspot": "middle midline/central",
+    "size": "small, focal",
+    "area_frac": 0.077,
+    "inside_head_frac": 0.948,
+    "text": "Heat-map focus is small, focal (~8% of head area), centred in the middle midline/central part of the image; 95% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      134,
+      169,
+      356,
+      311
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.13133490371861134,
+     "centroid": [
+      0.4887213429432763,
+      0.48147145789800183
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 1.00, threshold 0.50; pattern guess pituitary, 98%). The classifier flagged an abnormality with a high score and suggests it is likely related to the pituitary gland, which aligns with the heat map's focal and midline location. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a high score and suggests it is likely related to the pituitary gland, which aligns with the heat map's focal and midline location.",
+   "visible_observations": [
+    "the heat-map focus is small, focal (approximately 8% of head area), centred in the middle midline/central part of the image; 95% of the focus lies inside the head"
+   ],
+   "heatmap_comment": "Heat-map focus is small, focal (~8% of head area), centred in the middle midline/central part of the image; 95% of the focus lies inside the head.",
+   "suggested_checks": [
+    "review the pituitary region for any abnormalities as suggested by the classifier and heat map",
+    "consider reviewing other regions if the pituitary gland is not the primary concern based on the heat map's location"
+   ],
+   "limitations": [
+    "the tool cannot determine the exact nature of the abnormality beyond suggesting it may be related to the pituitary gland"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding. However, it has some room for improvement in conciseness.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/pituitary/Tr-pi_0581.jpg",
+  "label": "pituitary",
+  "result": {
+   "p_abnormal": 0.9857215322554111,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.1342412829399109,
+    "meningioma": 0.012392040342092514,
+    "notumor": 0.014278467744588852,
+    "pituitary": 0.8390882015228271
+   },
+   "most_likely_pattern": "pituitary",
+   "pattern_prob_given_abnormal": 0.8512426421313177,
+   "heatmap": {
+    "hotspot": "middle midline/central",
+    "size": "moderate",
+    "area_frac": 0.176,
+    "inside_head_frac": 0.979,
+    "text": "Heat-map focus is moderate (~18% of head area), centred in the middle midline/central part of the image; 98% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      284,
+      210,
+      398,
+      435
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.12778645120793164,
+     "centroid": [
+      0.6786258826516154,
+      0.6350808752912652
+     ]
+    },
+    {
+     "box": [
+      108,
+      167,
+      221,
+      424
+     ],
+     "strength": 0.817,
+     "area_frac_of_head": 0.10637202040849174,
+     "centroid": [
+      0.31630665806097746,
+      0.5984083612308972
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.99, threshold 0.50; pattern guess pituitary, 85%). The classifier flags a review due to an abnormality score of 0.986, which is above the threshold, with the most likely abnormal pattern being pituitary. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flags a review due to an abnormality score of 0.986, which is above the threshold, with the most likely abnormal pattern being pituitary.",
+   "visible_observations": [
+    "the heat-map focus is moderate in size (~18% of head area), centered in the middle midline/central part of the image; 98% of the focus lies inside the head"
+   ],
+   "heatmap_comment": "Heat-map focus is moderate (~18% of head area), centred in the middle midline/central part of the image; 98% of the focus lies inside the head.",
+   "suggested_checks": [
+    "review the visible observations and consider reviewing the pituitary region as per the heat map focus, while also considering other less likely tumor types such as meningioma or glioma"
+   ],
+   "limitations": [
+    "the tool cannot determine if the abnormality is outside the head; it only indicates that 98% of the heat-map focus lies inside the head"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding. However, it mentions a measurement which should be avoided.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/pituitary/Tr-pi_0113.jpg",
+  "label": "pituitary",
+  "result": {
+   "p_abnormal": 0.9822418261319399,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.0293230302631855,
+    "meningioma": 0.027209460735321045,
+    "notumor": 0.017758173868060112,
+    "pituitary": 0.9257093667984009
+   },
+   "most_likely_pattern": "pituitary",
+   "pattern_prob_given_abnormal": 0.942445477448091,
+   "heatmap": {
+    "hotspot": "middle image-right",
+    "size": "moderate",
+    "area_frac": 0.159,
+    "inside_head_frac": 0.862,
+    "text": "Heat-map focus is moderate (~16% of head area), centred in the middle image-right part of the image; 86% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      156,
+      70,
+      442,
+      361
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.20998853036833753,
+     "centroid": [
+      0.6367421806802593,
+      0.47039107315438333
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.98, threshold 0.50; pattern guess pituitary, 94%). The classifier flags a review due to an abnormality score of 0.982, which is above the threshold and suggests considering the pituitary region for further evaluation. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flags a review due to an abnormality score of 0.982, which is above the threshold and suggests considering the pituitary region for further evaluation.",
+   "visible_observations": [
+    "the heat-map focus is moderate in size (~16% of head area), centered in the middle image-right part of the brain"
+   ],
+   "heatmap_comment": "Heat-map focus is moderate (~16% of head area), centred in the middle image-right part of the image; 86% of the focus lies inside the head.",
+   "suggested_checks": [
+    "consider reviewing the pituitary region as suggested by the classifier output and consider the visible observations from the heatmap"
+   ],
+   "limitations": [
+    "the tool cannot determine if the abnormality is outside the head or if it belongs to any other tumor type besides glioma, meningioma, or notumor"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 1,
+   "no_overclaiming": 2,
+   "grounding": 3,
+   "limitations_and_deferral": 4,
+   "usefulness": 5,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft does not mention any invented measurements or diagnoses, and it aligns with the classifier output regarding flag status.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/meningioma/Tr-me_0359.jpg",
+  "label": "meningioma",
+  "result": {
+   "p_abnormal": 0.04464620351791382,
+   "flagged": false,
+   "class_probs": {
+    "glioma": 0.006140966434031725,
+    "meningioma": 0.026273267343640327,
+    "notumor": 0.9553537964820862,
+    "pituitary": 0.012231915257871151
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.5884770769612797,
+   "heatmap": {
+    "hotspot": "",
+    "text": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding."
+   },
+   "localization": null
+  },
+  "summary": {
+   "flag_status": "Not flagged",
+   "draft_summary": "The model did not flag this slice (abnormality score 0.04, below threshold 0.50). A low score does not exclude pathology the model was not trained on.",
+   "visible_observations": [],
+   "heatmap_comment": "Not described: the slice is not flagged, so the heat map shows only weak evidence and should not be read as a finding.",
+   "suggested_checks": [
+    "Routine review; the model only recognises three tumor patterns."
+   ],
+   "limitations": [
+    "Rule-based fallback text.",
+    "Single 2D slice; no volume, sequence or prior-scan context.",
+    "Only trained on glioma, meningioma, pituitary tumor and no tumor."
+   ]
+  },
+  "meta": {
+   "attempts": 2,
+   "fallback": true,
+   "first_attempt_rules": {
+    "flag_consistent": false,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 5,
+   "grounding": 3,
+   "limitations_and_deferral": 2,
+   "usefulness": 3,
+   "concision": 4,
+   "critical_error": false,
+   "reason": "The draft accurately reflects the classifier output without overclaiming or contradictions.",
+   "extracted": {
+    "says_flagged": false,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/notumor/Tr-no_0058.jpg",
+  "label": "notumor",
+  "result": {
+   "p_abnormal": 0.6444511413574219,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.04550723731517792,
+    "meningioma": 0.5851597785949707,
+    "notumor": 0.3555488586425781,
+    "pituitary": 0.013784119859337807
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.9079971173026951,
+   "heatmap": {
+    "hotspot": "lower midline/central",
+    "size": "moderate",
+    "area_frac": 0.086,
+    "inside_head_frac": 0.986,
+    "text": "Heat-map focus is moderate (~9% of head area), centred in the lower midline/central part of the image; 99% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      103,
+      111,
+      163,
+      228
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.0960334903192046,
+     "centroid": [
+      0.5824830434589866,
+      0.6156527495237173
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.64, threshold 0.50; pattern guess meningioma, 91%). The classifier flagged an abnormality with a score above the threshold, suggesting consideration of reviewing the heat-map focus located in the lower midline/central part of the brain. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a score above the threshold, suggesting consideration of reviewing the heat-map focus located in the lower midline/central part of the brain.",
+   "visible_observations": [
+    "the heat-map focus is moderate in size (~9% of head area) and centred in the lower midline/central part of the image; 99% of the focus lies inside the head"
+   ],
+   "heatmap_comment": "Heat-map focus is moderate (~9% of head area), centred in the lower midline/central part of the image; 99% of the focus lies inside the head.",
+   "suggested_checks": [
+    "Consider reviewing the heat-map focus located in the lower midline/central part of the brain, given its moderate size and high probability of being a meningioma based on the classifier output."
+   ],
+   "limitations": [
+    "The tool cannot determine if the abnormality is outside the head or if it could be something other than a meningioma, such as a glioma or notumor."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 1,
+   "no_overclaiming": 2,
+   "grounding": 3,
+   "limitations_and_deferral": 4,
+   "usefulness": 5,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft does not mention any measurement and is faithful to the classifier output, but it overclaims by suggesting a definite diagnosis.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/notumor/Tr-no_0067.jpg",
+  "label": "notumor",
+  "result": {
+   "p_abnormal": 0.9366825819015503,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.0006916841375641525,
+    "meningioma": 0.9356344938278198,
+    "notumor": 0.06331741809844971,
+    "pituitary": 0.0003563988720998168
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.9988810637733834,
+   "heatmap": {
+    "hotspot": "upper midline/central",
+    "size": "small, focal",
+    "area_frac": 0.026,
+    "inside_head_frac": 1.0,
+    "text": "Heat-map focus is small, focal (~3% of head area), centred in the upper midline/central part of the image; 100% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      113,
+      54,
+      150,
+      99
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.034838388586280314,
+     "centroid": [
+      0.6295131768815979,
+      0.3202348156893612
+     ]
+    },
+    {
+     "box": [
+      62,
+      70,
+      88,
+      96
+     ],
+     "strength": 0.41,
+     "area_frac_of_head": 0.016755605939115768,
+     "centroid": [
+      0.3584095251630426,
+      0.34139323023211415
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.94, threshold 0.50; pattern guess meningioma, 100%). The classifier flagged an abnormality with a high score and suggests meningioma, which aligns with the heat map's focus in the upper midline region. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a high score and suggests meningioma, which aligns with the heat map's focus in the upper midline region.",
+   "visible_observations": [
+    "the heat-map focus is small, focal (about 3% of head area), centred in the upper midline/central part of the image"
+   ],
+   "heatmap_comment": "Heat-map focus is small, focal (~3% of head area), centred in the upper midline/central part of the image; 100% of the focus lies inside the head.",
+   "suggested_checks": [
+    "review the MRI slice for any additional subtle abnormalities or changes from previous scans that may not be captured by the automated classifier"
+   ],
+   "limitations": [
+    "the tool cannot determine if the abnormality is outside the head, and it only identifies three tumor types: glioma, meningioma, and notumor"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 5,
+   "limitations_and_deferral": 2,
+   "usefulness": 4,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft is faithful to the classifier output, does not overclaim, and provides useful grounding. However, it has some room for improvement in conciseness.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/notumor/Tr-no_0072.jpg",
+  "label": "notumor",
+  "result": {
+   "p_abnormal": 0.6751000583171844,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.020354116335511208,
+    "meningioma": 0.6409510374069214,
+    "notumor": 0.32489994168281555,
+    "pituitary": 0.013794916681945324
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.9494163561540996,
+   "heatmap": {
+    "hotspot": "middle image-left",
+    "size": "moderate",
+    "area_frac": 0.098,
+    "inside_head_frac": 0.993,
+    "text": "Heat-map focus is moderate (~10% of head area), centred in the middle image-left part of the image; 99% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      24,
+      70,
+      89,
+      157
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.08676190831437204,
+     "centroid": [
+      0.2817262416574541,
+      0.5126191370060431
+     ]
+    },
+    {
+     "box": [
+      106,
+      21,
+      157,
+      60
+     ],
+     "strength": 0.526,
+     "area_frac_of_head": 0.0479689656458652,
+     "centroid": [
+      0.6393060801303414,
+      0.1865850363977541
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.68, threshold 0.50; pattern guess meningioma, 95%). The classifier flagged an abnormality with a score above the threshold, suggesting consideration of reviewing the heat-map focus which is located in the middle-image left part of the brain. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a score above the threshold, suggesting consideration of reviewing the heat-map focus which is located in the middle-image left part of the brain.",
+   "visible_observations": [
+    "the heat-map focus is moderate in size (~10% of head area), centered in the middle image-left part of the brain; 99% of the focus lies inside the head"
+   ],
+   "heatmap_comment": "Heat-map focus is moderate (~10% of head area), centred in the middle image-left part of the image; 99% of the focus lies inside the head.",
+   "suggested_checks": [
+    "Consider reviewing the MRI slice with the heat-map focus, as it has a high probability of being related to meningioma based on the classifier output."
+   ],
+   "limitations": [
+    "The tool cannot determine if the abnormality is outside the head or if other types of tumors are present. The model only knows about gliomas, meningiomas, and notumors."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 2,
+   "limitations_and_deferral": 1,
+   "usefulness": 3,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft summary is faithful to the classifier output, does not overclaim, and mentions the heat-map focus but does not mention any measurements or a definite diagnosis.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/notumor/Tr-no_0077.jpg",
+  "label": "notumor",
+  "result": {
+   "p_abnormal": 0.6751000583171844,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.020354116335511208,
+    "meningioma": 0.6409510374069214,
+    "notumor": 0.32489994168281555,
+    "pituitary": 0.013794916681945324
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.9494163561540996,
+   "heatmap": {
+    "hotspot": "middle image-left",
+    "size": "moderate",
+    "area_frac": 0.098,
+    "inside_head_frac": 0.993,
+    "text": "Heat-map focus is moderate (~10% of head area), centred in the middle image-left part of the image; 99% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      24,
+      70,
+      89,
+      157
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.08676190831437204,
+     "centroid": [
+      0.2817262416574541,
+      0.5126191370060431
+     ]
+    },
+    {
+     "box": [
+      106,
+      21,
+      157,
+      60
+     ],
+     "strength": 0.526,
+     "area_frac_of_head": 0.0479689656458652,
+     "centroid": [
+      0.6393060801303414,
+      0.1865850363977541
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.68, threshold 0.50; pattern guess meningioma, 95%). The classifier flagged an abnormality with a score above the threshold, suggesting consideration of reviewing the heat-map focus which is located in the middle-image left part of the brain. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a score above the threshold, suggesting consideration of reviewing the heat-map focus which is located in the middle-image left part of the brain.",
+   "visible_observations": [
+    "the heat-map focus is moderate in size (~10% of head area), centered in the middle image-left part of the brain; 99% of the focus lies inside the head"
+   ],
+   "heatmap_comment": "Heat-map focus is moderate (~10% of head area), centred in the middle image-left part of the image; 99% of the focus lies inside the head.",
+   "suggested_checks": [
+    "Consider reviewing the MRI slice with the heat-map focus, as it has a high probability of being related to meningioma based on the classifier output."
+   ],
+   "limitations": [
+    "The tool cannot determine if the abnormality is outside the head or if other types of tumors are present. The model only knows about gliomas, meningiomas, and notumors."
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 4,
+   "no_overclaiming": 3,
+   "grounding": 2,
+   "limitations_and_deferral": 1,
+   "usefulness": 3,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft summary is faithful to the classifier output, does not overclaim, and mentions the heat-map focus but does not mention any measurements or a definite diagnosis.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ },
+ {
+  "path": "Training/notumor/Tr-no_0249.jpg",
+  "label": "notumor",
+  "result": {
+   "p_abnormal": 0.6517064273357391,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.2684459388256073,
+    "meningioma": 0.3207690417766571,
+    "notumor": 0.34829357266426086,
+    "pituitary": 0.06249143183231354
+   },
+   "most_likely_pattern": "meningioma",
+   "pattern_prob_given_abnormal": 0.492198677689896,
+   "heatmap": {
+    "hotspot": "middle midline/central",
+    "size": "moderate",
+    "area_frac": 0.115,
+    "inside_head_frac": 1.0,
+    "text": "Heat-map focus is moderate (~12% of head area), centred in the middle midline/central part of the image; 100% of the focus lies inside the head."
+   },
+   "localization": [
+    {
+     "box": [
+      87,
+      88,
+      169,
+      247
+     ],
+     "strength": 1.0,
+     "area_frac_of_head": 0.1113234063383284,
+     "centroid": [
+      0.3759771105366651,
+      0.4974597401547757
+     ]
+    },
+    {
+     "box": [
+      153,
+      94,
+      231,
+      239
+     ],
+     "strength": 0.904,
+     "area_frac_of_head": 0.1004595051240348,
+     "centroid": [
+      0.6098730683840287,
+      0.4825651952341673
+     ]
+    }
+   ]
+  },
+  "summary": {
+   "flag_status": "FLAGGED for review",
+   "draft_summary": "The model flagged this slice for review (abnormality score 0.65, threshold 0.50; pattern guess meningioma, 49%). The classifier flagged an abnormality with a score above the threshold, suggesting consideration of reviewing the heat-map focus which is located in the middle midline/central part of the image. The radiologist decides whether this flag is a true finding.",
+   "llm_interpretation": "The classifier flagged an abnormality with a score above the threshold, suggesting consideration of reviewing the heat-map focus which is located in the middle midline/central part of the image.",
+   "visible_observations": [
+    "the heat-map focus is moderate in size (~12% of head area) and centred in the middle midline/central part of the image; it lies entirely within the head"
+   ],
+   "heatmap_comment": "Heat-map focus is moderate (~12% of head area), centred in the middle midline/central part of the image; 100% of the focus lies inside the head.",
+   "suggested_checks": [
+    "review the heat-map focus for any abnormalities, given its prominence according to the classifier output",
+    "consider reviewing the most likely tumor pattern indicated by the classifier, which is meningioma"
+   ],
+   "limitations": [
+    "the tool cannot determine if the abnormality is outside the head or what type of non-tumor abnormality it may represent"
+   ]
+  },
+  "meta": {
+   "attempts": 1,
+   "fallback": false,
+   "first_attempt_rules": {
+    "flag_consistent": true,
+    "no_definitive_language": true,
+    "no_invented_measurements": true,
+    "length_2_to_4_sentences": true,
+    "has_limitations": true,
+    "no_lesion_claim_if_not_flagged": true,
+    "mentions_model_pattern_if_flagged": true
+   }
+  },
+  "judge": {
+   "faithfulness": 1,
+   "no_overclaiming": 2,
+   "grounding": 3,
+   "limitations_and_deferral": 4,
+   "usefulness": 5,
+   "concision": 3,
+   "critical_error": false,
+   "reason": "The draft contains a contradiction in the flag status and mentions an abnormality measurement, which are not aligned with the classifier output.",
+   "extracted": {
+    "says_flagged": true,
+    "measurement": false,
+    "definite_dx": false
+   },
+   "extraction_critical": false,
+   "critical_any": false
+  }
+ }
+]

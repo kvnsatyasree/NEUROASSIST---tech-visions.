@@ -1,0 +1,13 @@
+# secrets
+mail.env
+*.pem
+# runtime data from the doctor portal: accounts (password hashes), patient records, stored scans,
+# verification-code outbox, HTTPS certificate. Recreated automatically on first start.
+artifacts/portal/
+artifacts/reviews.jsonl
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+# the dataset is not redistributed: download the Kaggle Brain Tumor MRI dataset and put Training/ next to this folder
+Training/

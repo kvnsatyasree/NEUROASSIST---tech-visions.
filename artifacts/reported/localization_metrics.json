@@ -1,0 +1,15 @@
+{
+  "n": 150,
+  "test": "blur marked region-1 box vs same-size random boxes inside the brain",
+  "mean_logodds_drop_marked_region": 1.31,
+  "mean_logodds_drop_random_region": 0.757,
+  "marked_region_drop_larger_than_random_mean": 0.7733,
+  "marked_region_beats_all_5_random": 0.4667,
+  "mean_box_area_frac_of_image": 0.1242,
+  "by_class_beats_random_mean": {
+    "glioma": 0.638,
+    "meningioma": 0.792,
+    "pituitary": 0.873
+  },
+  "note": "No ground-truth tumor outlines exist in this dataset, so this measures whether the marked region drives the model's flag, not whether it matches the true tumor."
+}

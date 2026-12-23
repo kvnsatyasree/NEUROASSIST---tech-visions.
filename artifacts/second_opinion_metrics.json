@@ -1,0 +1,37 @@
+{
+  "n": 852,
+  "main_ai_resnet18": {
+    "sensitivity": 0.9984,
+    "specificity": 0.9783,
+    "auroc": 0.9995,
+    "pattern_accuracy": 0.9789
+  },
+  "second_ai_efficientnet_b0": {
+    "sensitivity": 0.9936,
+    "specificity": 1.0,
+    "auroc": 0.9999,
+    "pattern_accuracy": 0.9859
+  },
+  "flag_agreement_rate": 0.9906,
+  "main_ai_flag_accuracy_when_agree": 0.9988,
+  "main_ai_flag_accuracy_when_disagree": 0.375,
+  "n_disagree": 8,
+  "errors_caught_by_disagreement": "5 of 6 main-AI flag errors",
+  "confidence_levels": {
+    "High": {
+      "n": 821,
+      "main_ai_flag_accuracy": 0.9988
+    },
+    "Medium": {
+      "n": 14,
+      "main_ai_flag_accuracy": 1.0
+    },
+    "Low": {
+      "n": 17,
+      "main_ai_flag_accuracy": 0.7059
+    }
+  },
+  "unusual_rate_on_test": 0.0176,
+  "main_ai_flag_accuracy_unusual": 0.7333,
+  "main_ai_flag_accuracy_familiar": 0.9976
+}

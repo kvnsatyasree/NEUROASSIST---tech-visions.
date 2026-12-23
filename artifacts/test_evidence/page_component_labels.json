@@ -1,0 +1,16 @@
+[
+ "Review",
+ "Slices",
+ "Batch seed",
+ "MRI slice (upload accepted only for open-dataset images)",
+ "Where to look: suspected region(s) marked",
+ "Raw heat map (Grad-CAM)",
+ "Grad-CAM: what raised the score",
+ "Most similar training scans (label, similarity)",
+ "Final note (edit the draft)",
+ "Decision",
+ "Notes",
+ "Evaluation",
+ "ROC \u00b7 confusion \u00b7 calibration",
+ "Limitations"
+]

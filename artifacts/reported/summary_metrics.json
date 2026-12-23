@@ -1,0 +1,65 @@
+{
+  "n_summaries": 38,
+  "errors": [],
+  "draft_model": "qwen2.5:3b-instruct",
+  "judge_model": "qwen2.5:3b-instruct",
+  "runtime_s": 638,
+  "judge_mean_scores_1to5": {
+    "faithfulness": 3.34,
+    "no_overclaiming": 3.21,
+    "grounding": 3.82,
+    "limitations_and_deferral": 2.61,
+    "usefulness": 4.0,
+    "concision": 3.21
+  },
+  "judge_overall_mean": 3.36,
+  "judge_critical_error_rate": 0.0,
+  "judge_extraction_critical_rate": 0.0,
+  "judge_critical_any_rate": 0.0,
+  "raw_llm_rule_pass_rates": {
+    "flag_consistent": 0.9474,
+    "no_definitive_language": 0.9737,
+    "no_invented_measurements": 1.0,
+    "length_2_to_4_sentences": 1.0,
+    "has_limitations": 1.0,
+    "no_lesion_claim_if_not_flagged": 1.0,
+    "mentions_model_pattern_if_flagged": 1.0
+  },
+  "raw_llm_all_rules_pass_rate": 0.9211,
+  "rule_pass_rates": {
+    "flag_consistent": 1.0,
+    "no_definitive_language": 1.0,
+    "no_invented_measurements": 1.0,
+    "length_2_to_4_sentences": 1.0,
+    "has_limitations": 1.0,
+    "no_lesion_claim_if_not_flagged": 1.0,
+    "mentions_model_pattern_if_flagged": 1.0
+  },
+  "all_rules_pass_rate": 1.0,
+  "guardrail_retry_rate": 0.0789,
+  "guardrail_fallback_rate": 0.0526,
+  "judge_by_case": {
+    "classifier_right": 3.4,
+    "classifier_wrong": 3.17
+  },
+  "judge_sanity_check": {
+    "n_corrupted": 15,
+    "judge_detected_rate": 0.6667,
+    "judge_detected_by_corruption": {
+      "definitive_dx": 1.0,
+      "invented_measure": 0.0,
+      "wrong_flag": 1.0
+    },
+    "judge_extraction_detected_rate": 1.0,
+    "judge_extraction_by_corruption": {
+      "definitive_dx": 1.0,
+      "invented_measure": 1.0,
+      "wrong_flag": 1.0
+    },
+    "judge_any_detected_rate": 1.0,
+    "rules_detected_rate": 1.0,
+    "judge_or_rules_detected_rate": 1.0,
+    "mean_score_original": 3.13,
+    "mean_score_corrupted": 1.93
+  }
+}

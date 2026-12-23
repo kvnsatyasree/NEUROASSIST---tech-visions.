@@ -1,0 +1,101 @@
+{
+ "time": "2026-12-23T20:48:07",
+ "slice_id": "S-6B9C58",
+ "external_image": false,
+ "slice": "Training/pituitary/Tr-piTr_0004.jpg",
+ "model": {
+  "p_abnormal": 0.9897794537246227,
+  "flagged": true,
+  "class_probs": {
+   "glioma": 0.00902812834829092,
+   "meningioma": 0.003026600694283843,
+   "notumor": 0.010220546275377274,
+   "pituitary": 0.9777247905731201
+  },
+  "most_likely_pattern": "pituitary",
+  "pattern_prob_given_abnormal": 0.9878208593781778,
+  "heatmap": {
+   "hotspot": "middle midline/central",
+   "size": "moderate",
+   "area_frac": 0.12,
+   "inside_head_frac": 0.999,
+   "text": "Heat-map focus is moderate (~12% of head area), centred in the middle midline/central part of the image; 100% of the focus lies inside the head."
+  },
+  "localization": [
+   {
+    "box": [
+     110,
+     170,
+     390,
+     363
+    ],
+    "strength": 1.0,
+    "area_frac_of_head": 0.17537066399621687,
+    "centroid": [
+     0.5067346937258106,
+     0.5483136033960408
+    ]
+   }
+  ],
+  "second_opinion": {
+   "p_abnormal": 0.9888128712773323,
+   "flagged": true,
+   "class_probs": {
+    "glioma": 0.014334164559841156,
+    "meningioma": 0.01201425027102232,
+    "notumor": 0.011187128722667694,
+    "pituitary": 0.9624645113945007
+   },
+   "most_likely_pattern": "pituitary",
+   "pattern_prob_given_abnormal": 0.9733535427701349
+  },
+  "familiarity": {
+   "distance": 0.012214481830596924,
+   "unusual": false,
+   "cutoff": 0.0954621434211731,
+   "neighbours": [
+    {
+     "path": "Training/pituitary/Tr-pi_1259.jpg",
+     "label": "pituitary",
+     "similarity": 0.9893680214881897
+    },
+    {
+     "path": "Training/pituitary/Tr-piTr_0003.jpg",
+     "label": "pituitary",
+     "similarity": 0.988589346408844
+    },
+    {
+     "path": "Training/pituitary/Tr-pi_1258.jpg",
+     "label": "pituitary",
+     "similarity": 0.9878554940223694
+    }
+   ],
+   "majority": "pituitary"
+  },
+  "confidence": {
+   "level": "High",
+   "reasons": [
+    "both AIs agree with a clear score",
+    "the image looks like the training scans"
+   ]
+  }
+ },
+ "ai_draft": {
+  "flag_status": "FLAGGED for review",
+  "draft_summary": "The model flagged this slice for review (abnormality score 0.99, threshold 0.50; pattern guess pituitary, 99%). The classifier flagged an abnormality with a high score and suggests it is likely related to the pituitary gland, which aligns with the heat map's focus in the central midline region. The radiologist decides whether this flag is a true finding.",
+  "llm_interpretation": "The classifier flagged an abnormality with a high score and suggests it is likely related to the pituitary gland, which aligns with the heat map's focus in the central midline region.",
+  "visible_observations": [
+   "the heat-map focus is moderate-sized (~12% of head area), centred in the middle midline/central part of the image"
+  ],
+  "heatmap_comment": "Heat-map focus is moderate (~12% of head area), centred in the middle midline/central part of the image; 100% of the focus lies inside the head.",
+  "suggested_checks": [
+   "review the pituitary gland region as per the heat map for any abnormalities, given its high probability and location"
+  ],
+  "limitations": [
+   "the tool cannot determine if the abnormality is a tumor or another condition such as cyst, inflammation, or other non-tumor pathology"
+  ]
+ },
+ "radiologist_decision": "Agree: abnormal, follow up",
+ "final_note": "Edited note: AUTOMATED TEST",
+ "notes": "automated test"
+}

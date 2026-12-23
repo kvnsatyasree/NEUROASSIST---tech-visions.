@@ -1,0 +1,2 @@
+collected 24, failed 0, passed 24
+LLM model: qwen2.5:3b-instruct
